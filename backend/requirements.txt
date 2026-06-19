@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+python-dotenv
+openpyxl
+pymysql
+numpy
+python-multipart
+python-docx
+PyMuPDF
